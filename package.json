@@ -1,5 +1,5 @@
 {
-  "name": "eco-real-estate-import-validator",
+  "name": "@eco/real-estate-import-validator",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
